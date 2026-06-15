@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #162f0f;
+    color: #774545;
+    text-align: center;
+}
+
+header {
+    background-color: #222503;
+    color: rgb(195, 162, 31);
+    padding: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(223, 99, 99, 0.1);
+}
+
+/* Diseño del contenedor principal */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 40px;
+}
+
+/* Diseño de cada carta de Pokemón */
+.card {
+    background: rgb(234, 196, 196);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(29, 28, 28, 0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(44, 41, 41, 0.2);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    background-color: #769176;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+.card h3 {
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    color: #2171c1;
+}
+
+.error {
+    color: #70232c;
+    font-weight: bold;
+    grid-column: 1 / -1;
+}
+
+.loading {
+    grid-column: 1 / -1;
+    font-size: 1.2rem;
+    color: #842738;
+}
